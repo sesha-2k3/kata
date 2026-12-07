@@ -30,7 +30,8 @@ A structured record of algorithmic problem solving, organized by pattern.
 
 | Week of | Solved | Goal |
 |---|---:|:---:|
-| Nov 30, 2026 | 0 | ⏳ |
+| Dec 07, 2026 | 0 | ⏳ |
+| Nov 30, 2026 | 0 | ❌ |
 | Nov 23, 2026 | 0 | ❌ |
 | Nov 16, 2026 | 0 | ❌ |
 | Nov 09, 2026 | 0 | ❌ |
